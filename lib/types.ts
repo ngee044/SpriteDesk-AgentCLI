@@ -1,0 +1,21 @@
+export type SpriteVersion = {
+  id: string;
+  assetId: string;
+  version: number;
+  name: string;
+  author: string;
+  source: string;
+  license: string;
+  tags: string[];
+  width: number;
+  height: number;
+  frameWidth: number;
+  frameHeight: number;
+  fps: number;
+  status: "pending" | "approved" | "rejected";
+  baseId: string | null;
+  derivedFrom: string | null;
+  createdAt: string;
+  sha256: string;
+  reason: string | null;
+};
